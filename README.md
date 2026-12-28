@@ -1,11 +1,11 @@
-# Hi, I'm Ielaiza
+<h1 align="center">Hi, I'm Ielaiza</h1>
 
-### Software Developer | AI & Machine Learning Engineering Student
+<h3 align="center">Software Developer</h3>
 
-Software Developer with a background in software development and project management. Currently pursuing a BSc in Artificial Intelligence & Machine Learning Engineering, with an interest in building practical technology solutions.
+Software Developer based in Suriname, with a background in software development, UI/UX design, and technology project management. Currently pursuing a BSc in Artificial Intelligence & Machine Learning Engineering at Amsterdam Tech.
 
-My focus is on software engineering, machine learning, and responsible AI, particularly in developing technology that addresses real-world challenges.
+My interests include machine learning, responsible AI, and developing practical technology solutions, particularly within education and other real-world applications.
 
-### Find me
+### Find me:
 
-- **LinkedIn:** [Ielaiza Ellensburg](https://www.linkedin.com/in/ielaiza-ellensburg-b9223223a/)
+- 💼 LinkedIn: [Ielaiza Ellensburg](https://www.linkedin.com/in/ielaiza-ellensburg-b9223223a/)
