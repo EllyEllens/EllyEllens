@@ -2,7 +2,7 @@
 
 <h3 align="center">Software Developer</h3>
 
-Software Developer based in Suriname, with a background in software development, UI/UX design, and technology project management. Currently pursuing a BSc in Artificial Intelligence & Machine Learning Engineering at Amsterdam Tech.
+Software Developer based in Suriname, with a background in software development and technology project management. Currently pursuing a BSc in Artificial Intelligence & Machine Learning Engineering at Amsterdam Tech.
 
 My interests include machine learning, responsible AI, and developing practical technology solutions, particularly within education and other real-world applications.
 
