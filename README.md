@@ -9,3 +9,4 @@ My interests include machine learning, responsible AI, and developing practical 
 ### Find me:
 
 - 💼 LinkedIn: [Ielaiza Ellensburg](https://www.linkedin.com/in/ielaiza-ellensburg-b9223223a/)
+- 🌐 Prtfolio: Coming Soon...
